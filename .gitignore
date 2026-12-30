@@ -1,0 +1,9 @@
+# Local compiled generator and regenerated outputs
+generate_thermomap_dataset
+regenerated_dataset/
+*.o
+
+# Editor and operating-system files
+.DS_Store
+.vscode/
+.idea/
